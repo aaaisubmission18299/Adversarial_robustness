@@ -1,0 +1,14 @@
+baselines
+casia_webface
+evaluations
+Face_forget
+Face_forget_vggfacedata
+image
+output_images
+__pycache__
+scripts_resnet_casia
+resnet50\ _scripts/checkpoints
+scripts/exps/CLGSLoRA/start80forgetper20lr1e-2beta0.15-20250412094235/task-level
+vggvitresults
+*/__pycache__
+vit_pytorch_face
